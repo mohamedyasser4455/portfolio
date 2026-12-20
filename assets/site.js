@@ -1,0 +1,3 @@
+(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img'),p=lb.querySelector('p');
+document.querySelectorAll('.card').forEach(function(c){c.addEventListener('click',function(){im.src=c.dataset.full;p.textContent=c.querySelector('b').textContent+' — '+c.querySelector('span').textContent;lb.classList.add('on')})});
+lb.addEventListener('click',function(){lb.classList.remove('on')});document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')})})();

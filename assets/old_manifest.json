@@ -1,0 +1,290 @@
+[
+ {
+  "file": "assets/img/old_01.jpg",
+  "alt": "Structural Model",
+  "tag": "Revit Structural",
+  "label": "Multi-Story RC Building \u00b7 Isometric",
+  "section": "modelling",
+  "web": "img/old_01.webp"
+ },
+ {
+  "file": "assets/img/old_02.jpg",
+  "alt": "Building",
+  "tag": "LOD 400",
+  "label": "Flat Plate Structure",
+  "section": "modelling",
+  "web": "img/old_02.webp"
+ },
+ {
+  "file": "assets/img/old_03.jpg",
+  "alt": "Equipment",
+  "tag": "Revit Model",
+  "label": "Equipment Room",
+  "section": "modelling",
+  "web": "img/old_03.webp"
+ },
+ {
+  "file": "assets/img/old_04.jpg",
+  "alt": "Building 2",
+  "tag": "Structural",
+  "label": "L-Shape Building",
+  "section": "modelling",
+  "web": "img/old_04.webp"
+ },
+ {
+  "file": "assets/img/old_05.jpg",
+  "alt": "Building 3",
+  "tag": "Structural",
+  "label": "Multi-Wing Complex",
+  "section": "modelling",
+  "web": "img/old_05.webp"
+ },
+ {
+  "file": "assets/img/old_06.jpg",
+  "alt": "Point Cloud",
+  "tag": "Scan to BIM \u00b7 LOD 500",
+  "label": "Point Cloud \u00b7 As-Built",
+  "section": "modelling",
+  "web": "img/old_06.webp"
+ },
+ {
+  "file": "assets/img/old_07.png",
+  "alt": "Bridge/Culvert Model",
+  "tag": "Bridge \u00b7 WADI SAFAR",
+  "label": "Girder Bridge Structural Model \u00b7 WADI SAFAR \u00b7 KSA",
+  "section": "modelling",
+  "web": "img/old_07.webp"
+ },
+ {
+  "file": "assets/img/old_08.png",
+  "alt": "High-Rise Tower",
+  "tag": "Structural Tower \u00b7 UAE",
+  "label": "High-Rise Structural Model \u00b7 Electra / Vega Tower \u00b7 Curved Facade",
+  "section": "modelling",
+  "web": "img/old_08.webp"
+ },
+ {
+  "file": "assets/img/old_09.png",
+  "alt": "Cover",
+  "tag": "Cover Sheet",
+  "label": "Marble Factory \u00b7 Structural SD Package",
+  "section": "drawings",
+  "web": "img/old_09.webp"
+ },
+ {
+  "file": "assets/img/old_10.png",
+  "alt": "Foundation Plan",
+  "tag": "CONC-SD \u00b7 ST003",
+  "label": "RC Foundation Concrete Dimension Details",
+  "section": "drawings",
+  "web": "img/old_10.webp"
+ },
+ {
+  "file": "assets/img/old_11.png",
+  "alt": "Footing Key Plan",
+  "tag": "RFT-SD \u00b7 Sheet 006",
+  "label": "Foundation Key Plan + Footing Shot",
+  "section": "drawings",
+  "web": "img/old_11.webp"
+ },
+ {
+  "file": "assets/img/old_12.png",
+  "alt": "Footing RFT",
+  "tag": "RFT-SD \u00b7 Sheet 007",
+  "label": "Footing Reinforcement \u00b7 F1\u2013F4 Details",
+  "section": "drawings",
+  "web": "img/old_12.webp"
+ },
+ {
+  "file": "assets/img/old_13.png",
+  "alt": "Tie Beams",
+  "tag": "Tie Beams RFT",
+  "label": "TB Details \u00b7 Cross Sections",
+  "section": "drawings",
+  "web": "img/old_13.webp"
+ },
+ {
+  "file": "assets/img/old_14.png",
+  "alt": "Columns",
+  "tag": "Columns RFT",
+  "label": "C2 Keyplans \u00b7 Column Schedule",
+  "section": "drawings",
+  "web": "img/old_14.webp"
+ },
+ {
+  "file": "assets/img/old_15.png",
+  "alt": "Stairs",
+  "tag": "Stair RFT",
+  "label": "Stair Sections \u00b7 3D Shot",
+  "section": "drawings",
+  "web": "img/old_15.webp"
+ },
+ {
+  "file": "assets/img/old_16.png",
+  "alt": "Schedule",
+  "tag": "Details & Schedule \u00b7 ST006",
+  "label": "Material Takeoff \u00b7 Schedules",
+  "section": "drawings",
+  "web": "img/old_16.webp"
+ },
+ {
+  "file": "assets/img/old_17.png",
+  "alt": "Sections",
+  "tag": "Sections \u00b7 ST005",
+  "label": "Structural Sections 1\u20134",
+  "section": "drawings",
+  "web": "img/old_17.webp"
+ },
+ {
+  "file": "assets/img/old_18.png",
+  "alt": "Health Club Framing Plan",
+  "tag": "CONC-SD \u00b7 Post-Tension",
+  "label": "Health Club Floor Framing Plan \u00b7 Curved PT Slab \u00b7 Swimming Pool Structure",
+  "section": "drawings",
+  "web": "img/old_18.webp"
+ },
+ {
+  "file": "assets/img/old_19.png",
+  "alt": "L Column",
+  "tag": "Concrete Column",
+  "label": "L-Section Column Family",
+  "section": "families",
+  "web": "img/old_19.webp"
+ },
+ {
+  "file": "assets/img/old_20.png",
+  "alt": "Footing",
+  "tag": "PC &amp; RC Footing",
+  "label": "Stepped Concrete Footing",
+  "section": "families",
+  "web": "img/old_20.webp"
+ },
+ {
+  "file": "assets/img/old_21.png",
+  "alt": "Pile",
+  "tag": "Pile Cap",
+  "label": "Pile Cap with Bored Piles",
+  "section": "families",
+  "web": "img/old_21.webp"
+ },
+ {
+  "file": "assets/img/old_22.png",
+  "alt": "Beam",
+  "tag": "Tapered Beam",
+  "label": "Rectangular Tapered Beam Family",
+  "section": "families",
+  "web": "img/old_22.webp"
+ },
+ {
+  "file": "assets/img/old_23.png",
+  "alt": "Retaining Wall",
+  "tag": "Retaining Wall",
+  "label": "Tapered Retaining Wall Panel",
+  "section": "families",
+  "web": "img/old_23.webp"
+ },
+ {
+  "file": "assets/img/old_24.png",
+  "alt": "RFT Detail",
+  "tag": "RFT Detail",
+  "label": "Reinforcement Distribution Detail",
+  "section": "families",
+  "web": "img/old_24.webp"
+ },
+ {
+  "file": "assets/img/old_25.jpg",
+  "alt": "Precast Corbel",
+  "tag": "Precast Family",
+  "label": "Precast Beam with Corbel",
+  "section": "families",
+  "web": "img/old_25.webp"
+ },
+ {
+  "file": "assets/img/old_26.jpg",
+  "alt": "Precast Holes",
+  "tag": "Precast Family",
+  "label": "Cable Duct Openings",
+  "section": "families",
+  "web": "img/old_26.webp"
+ },
+ {
+  "file": "assets/img/old_27.png",
+  "alt": "4D Simulation Day 55",
+  "tag": "4D \u00b7 Day 55 \u00b7 Week 8",
+  "label": "",
+  "section": "coordination",
+  "web": "img/old_27.webp"
+ },
+ {
+  "file": "assets/img/old_28.png",
+  "alt": "4D Simulation Day 198",
+  "tag": "4D \u00b7 Day 198 \u00b7 Week 29",
+  "label": "",
+  "section": "coordination",
+  "web": "img/old_28.webp"
+ },
+ {
+  "file": "assets/img/old_29.jpg",
+  "alt": "Wall Opening Script",
+  "tag": "Script 01 \u00b7 Wall Opening Automation",
+  "label": "",
+  "section": "dynamo",
+  "web": "img/old_29.webp"
+ },
+ {
+  "file": "assets/img/old_30.png",
+  "alt": "Cleanup Script",
+  "tag": "Script 02 \u00b7 Python",
+  "label": "Clean Up Unused Schedules",
+  "section": "dynamo",
+  "web": "img/old_30.webp"
+ },
+ {
+  "file": "assets/img/old_31.png",
+  "alt": "Create Levels Script",
+  "tag": "Script 03",
+  "label": "Create Levels & Views from Excel",
+  "section": "dynamo",
+  "web": "img/old_31.webp"
+ },
+ {
+  "file": "assets/img/old_32.png",
+  "alt": "Grid Renaming Script",
+  "tag": "Script 04",
+  "label": "Organization & Renaming Grid",
+  "section": "dynamo",
+  "web": "img/old_32.webp"
+ },
+ {
+  "file": "assets/img/old_33.png",
+  "alt": "Color RFT Script",
+  "tag": "Script 05",
+  "label": "Color Reinforcement for 3D Shots",
+  "section": "dynamo",
+  "web": "img/old_33.webp"
+ },
+ {
+  "file": "assets/img/old_34.jpg",
+  "alt": "Quantities",
+  "tag": "Quantities Dashboard",
+  "label": "Concrete Volume by Level & Category",
+  "section": "powerbi",
+  "web": "img/old_34.webp"
+ },
+ {
+  "file": "assets/img/old_35.jpg",
+  "alt": "QA/QC",
+  "tag": "BIM QA / QC",
+  "label": "Autodesk Model Checker",
+  "section": "powerbi",
+  "web": "img/old_35.webp"
+ },
+ {
+  "file": "assets/img/old_36.jpg",
+  "alt": "Clash",
+  "tag": "Clash Tracking \u00b7 Weekly Progress",
+  "label": "New \u00b7 Active \u00b7 Approved \u00b7 Resolved Clashes by Week",
+  "section": "powerbi",
+  "web": "img/old_36.webp"
+ }
+]
