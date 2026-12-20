@@ -34,6 +34,8 @@ dl div{display:grid;grid-template-columns:74px 1fr;gap:8px;font-size:13px}dt{col
 .card img{width:100%;display:block;aspect-ratio:16/10;object-fit:contain;background:#fff}
 .card.first img{aspect-ratio:16/8.5}
 figcaption{padding:10px 14px;display:flex;flex-direction:column}figcaption b{font-size:13px;font-weight:600}figcaption span{font-size:12px;color:var(--mut)}
+.wf{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.wf div{padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--card);position:relative}.wf span{font-family:'JetBrains Mono',monospace;color:var(--ac2);font-size:12px}.wf h3{font-size:16px;margin:4px 0}.wf p{font-size:12.5px;color:var(--mut);line-height:1.5}
+@media(max-width:980px){.wf{grid-template-columns:1fr 1fr}}
 .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.sk{padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.sk h3{font-size:16px;margin-bottom:6px}.sk p{color:var(--mut);font-size:14px}
 .cap{margin-bottom:52px}.cap h3{font-size:22px;font-weight:700}.cap>p{color:var(--mut);margin:4px 0 18px;font-size:14.5px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
